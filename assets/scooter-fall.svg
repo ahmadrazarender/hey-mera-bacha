@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="The little tumble">
+    <defs>
+      <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff7f1"/><stop offset="1" stop-color="#f8dce6"/></linearGradient>
+      <linearGradient id="dress" x2="0" y2="1"><stop stop-color="#e9a9bf"/><stop offset="1" stop-color="#c9789b"/></linearGradient>
+      <linearGradient id="shirt" x2="0" y2="1"><stop stop-color="#a9c6b7"/><stop offset="1" stop-color="#6e9d89"/></linearGradient>
+      <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+    </defs>
+    <rect width="900" height="560" rx="34" fill="url(#bg)"/>
+    <circle cx="110" cy="100" r="48" fill="#fff" opacity=".45"/><circle cx="790" cy="420" r="75" fill="#fff" opacity=".35"/>
+    <g fill="#d7a65d" opacity=".8"><path d="M170 80l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M735 100l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+    <text x="450" y="48" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#9b6377">The little tumble</text>
+    <path d="M100 420q200-90 380 0t320 0" fill="none" stroke="#a9c99f" stroke-width="90"/><g transform="translate(450 330) rotate(55)" stroke="#684b50" stroke-width="5"><circle cy="-60" r="32" fill="#f2c5a7"/><path d="M-32-65q0-42 34-42 32 4 28 42" fill="#49353d"/><path d="M-38-28h75l25 80h-115z" fill="#d98eaa"/><path d="M-25 45l-55 35m110-35 50 35" stroke-width="14" fill="none"/></g><g fill="#d69a4c"><path d="M600 180l8 18 18 8-18 8-8 18-8-18-18-8 18-8z"/></g>
+    <text x="450" y="525" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#a16e7e">A safe fall, then a big laugh.</text>
+    </svg>

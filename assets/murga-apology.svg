@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="A cute embarrassed cartoon boy doing the traditional Murga school punishment: deeply squatting, bent forward, both arms passing between his legs and reaching back to hold his ears.">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff7f1"/><stop offset="1" stop-color="#f8dce6"/></linearGradient></defs>
+<rect width="900" height="560" rx="34" fill="url(#bg)"/><circle cx="110" cy="100" r="48" fill="#fff" opacity=".45"/><circle cx="790" cy="420" r="75" fill="#fff" opacity=".35"/>
+<g fill="#d7a65d" opacity=".8"><path d="M170 80l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M735 100l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+<text x="450" y="48" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#9b6377">A little apology</text>
+<ellipse cx="450" cy="455" rx="190" ry="20" fill="#b88998" opacity=".25"/>
+<!-- Deep squat: thighs angle outward, knees bent, feet planted. -->
+<g stroke="#684b50" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-65 5 Q-145 45 -150 150 Q-150 205 -105 220 L-65 220 Q-40 190 -55 150 L-20 75Z" transform="translate(450 190)" fill="#a9c6b7"/>
+  <path d="M65 5 Q145 45 150 150 Q150 205 105 220 L65 220 Q40 190 55 150 L20 75Z" transform="translate(450 190)" fill="#a9c6b7"/>
+  <path d="M-145 218h68m154 0h68" transform="translate(450 190)" fill="none" stroke-width="14"/>
+  <!-- Bent-forward torso and lowered head. -->
+  <path d="M-65 0 Q-45 -65 5 -85 Q65 -85 80 -25 L55 65 Q0 85 -55 60Z" transform="translate(450 190)" fill="#a9c6b7"/>
+  <path d="M-35 -62 Q-62 -95 -60 -125" transform="translate(450 190)" fill="none" stroke="#f2c5a7" stroke-width="24"/>
+  <ellipse cx="390" cy="64" rx="48" ry="53" fill="#f2c5a7"/>
+  <path d="M342 56 Q333 2 386 0 Q433 5 438 58 L421 42 Q389 55 356 35Z" fill="#49353d"/>
+  <path d="M367 63q8 8 15 0m18 0q8 8 15 0" fill="none" stroke-width="3"/>
+  <path d="M374 89q15-9 27 0" fill="none" stroke="#b66d78" stroke-width="4"/>
+  <path d="M347 90q-14 6-20 19m112-19q14 6 20 19" fill="none" stroke="#e59aaa" stroke-width="8"/>
+  <!-- Both arms travel down through the gap between the thighs, then bend back up to the ears. -->
+  <path d="M395 150 Q390 205 420 260 Q432 285 415 305 Q397 320 384 300 Q370 277 389 255 Q405 230 380 204 Q360 184 354 150" fill="none" stroke="#f2c5a7" stroke-width="19"/>
+  <path d="M505 150 Q510 205 480 260 Q468 285 485 305 Q503 320 516 300 Q530 277 511 255 Q495 230 520 204 Q540 184 546 150" fill="none" stroke="#f2c5a7" stroke-width="19"/>
+  <!-- Hands visibly hold both ears. -->
+  <path d="M354 150q-22-10-18-31m210 31q22-10 18-31" fill="none" stroke="#f2c5a7" stroke-width="19"/>
+  <path d="M330 120q-10-9-3-19m237 19q10-9 3-19" fill="none" stroke="#684b50" stroke-width="5"/>
+</g>
+<g fill="#d77d9f"><path d="M210 160c-22-22-50 9 0 43 50-34 22-65 0-43z"/><path d="M700 180c-18-18-42 8 0 36 42-28 18-54 0-36z"/></g>
+<text x="450" y="525" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#a16e7e">Your Rumi is learning, always.</text>
+</svg>

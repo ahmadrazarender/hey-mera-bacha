@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="The first look">
+    <defs>
+      <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff7f1"/><stop offset="1" stop-color="#f8dce6"/></linearGradient>
+      <linearGradient id="dress" x2="0" y2="1"><stop stop-color="#e9a9bf"/><stop offset="1" stop-color="#c9789b"/></linearGradient>
+      <linearGradient id="shirt" x2="0" y2="1"><stop stop-color="#a9c6b7"/><stop offset="1" stop-color="#6e9d89"/></linearGradient>
+      <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+    </defs>
+    <rect width="900" height="560" rx="34" fill="url(#bg)"/>
+    <circle cx="110" cy="100" r="48" fill="#fff" opacity=".45"/><circle cx="790" cy="420" r="75" fill="#fff" opacity=".35"/>
+    <g fill="#d7a65d" opacity=".8"><path d="M170 80l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M735 100l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+    <text x="450" y="48" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#9b6377">The first look</text>
+    <rect x="70" y="155" width="760" height="260" rx="20" fill="#e5d9c9"/><path d="M120 230h660v185H120z" fill="#f4eee4" stroke="#b79d88" stroke-width="5"/><path d="M95 230l355-95 355 95z" fill="#c99a80" stroke="#a87e6a" stroke-width="5"/><g fill="#b6cdb7"><circle cx="155" cy="180" r="55"/><circle cx="745" cy="180" r="55"/></g><g transform="translate(580 300)"><circle r="26" cy="-48" fill="#f2c5a7"/><path d="M-28-52q0-45 30-45 32 5 27 45l-10-17q-18 8-38-2z" fill="#49353d"/><path d="M-35-18h70l18 100h-105z" fill="#d78fac"/></g><g transform="translate(310 320)"><circle r="25" cy="-48" fill="#f2c5a7"/><path d="M-28-52q0-45 30-45 32 5 27 45l-10-17q-18 8-38-2z" fill="#49353d"/><path d="M-35-18h70l18 100h-105z" fill="#82a996"/></g><path d="M350 265q85-80 175 0" fill="none" stroke="#d49a4f" stroke-width="4" stroke-dasharray="7 9"/>
+    <text x="450" y="525" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#a16e7e">A quiet campus moment.</text>
+    </svg>
